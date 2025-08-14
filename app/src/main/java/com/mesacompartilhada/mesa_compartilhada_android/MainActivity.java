@@ -8,6 +8,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.mesacompartilhada.mesa_compartilhada_android.databinding.ActivityMainBinding;
 import com.mesacompartilhada.mesa_compartilhada_android.ui.LoginPageActivity;
+import com.mesacompartilhada.mesa_compartilhada_android.ui.RegisterPageActivity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -23,6 +24,11 @@ public class MainActivity extends AppCompatActivity {
 
         binding.buttonLoginPage.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, LoginPageActivity.class);
+            startActivity(intent);
+        });
+
+        binding.buttonRegisterPage.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, RegisterPageActivity.class);
             startActivity(intent);
         });
 

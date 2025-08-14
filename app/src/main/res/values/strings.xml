@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">mesa-compartilhada-android</string>
+
+    <string-array name="spring_tipos_empresa">
+        <item>Doadora</item>
+        <item>Recebedora</item>
+    </string-array>
+
+    <string-array name="spring_categorias_estabelecimento">
+        <item>Doadora</item>
+        <item>Recebedora</item>
+    </string-array>
 </resources>
